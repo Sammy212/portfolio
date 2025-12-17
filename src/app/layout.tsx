@@ -14,7 +14,7 @@ const calistoga = Calistoga({
 
 export const metadata: Metadata = {
   title: "Samuel Afolabi Portfolio",
-  description: "Senior Mern Stack Developer",
+  description: "Senior Full Stack Developer",
 };
 
 export default function RootLayout({
