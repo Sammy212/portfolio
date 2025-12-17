@@ -502,5 +502,12 @@ export const testimonials = [
     text: "Sam's work on our website has been nothing short of exceptional. He's a talented developer who is also a great communicator. We highly recommend him.",
     avatar: testimonialAvatar5,
   },
+  // {
+  //   name: "Opeyemi Aiku",
+  //   position: "Principal Partner",
+  //   company: "Sion Wealth",
+  //   text: "I had the pleasure of working with Samuel on a website redesign project, and I couldn't be more pleased with the experience. From start to finish, Samuel demonstrated professionalism, creativity, and a high level of expertise. He was not only responsive and proactive but also made collaboration seamless. \n\n Samuel truly understood the project's vision and brought it to life with a sleek, modern design that aligned perfectly with our premium market positioning. The website is visually appealing, with an intuitive navigation structure and interactive sections that exceeded expectations. \n\n What stood out the most was Samuel's excellent communication. He was quick to respond to my feedback and offered insightful suggestions, ensuring the final product was exactly what I had envisioned. Working with him was a smooth and enjoyable process, and I would highly recommend him to anyone seeking a skilled and reliable web designer.",
+  //   avatar: testimonialAvatar1,
+  // },
 ];
 
